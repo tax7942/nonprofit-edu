@@ -1,0 +1,58 @@
+site_name: 비영리·공익법인 실무 교육
+site_description: 비영리법인·공익법인·사회적협동조합의 회계와 세무 실무 교육 자료
+site_url: https://tax7942.github.io/nonprofit-edu/  # GitHub 계정명이 다르면 수정하세요
+
+theme:
+  name: material
+  language: ko
+  palette:
+    # 라이트 모드
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: teal
+      accent: teal
+      toggle:
+        icon: material/weather-night
+        name: 다크 모드로 전환
+    # 다크 모드
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: teal
+      accent: teal
+      toggle:
+        icon: material/weather-sunny
+        name: 라이트 모드로 전환
+  features:
+    - navigation.sections     # 왼쪽 메뉴를 섹션으로 표시
+    - navigation.top          # 위로 가기 버튼
+    - toc.follow              # 스크롤 따라 목차 하이라이트
+    - search.highlight        # 검색어 하이라이트
+    - content.tooltips
+
+markdown_extensions:
+  - admonition                # !!! note 형태의 강조 박스
+  - tables
+  - attr_list
+  - md_in_html
+  - footnotes
+  - pymdownx.details          # 접었다 펴는 박스
+  - pymdownx.superfences
+  - pymdownx.snippets:        # 공통조각 삽입 기능
+      base_path: docs/includes
+      check_paths: true
+
+plugins:
+  - search:
+      lang: ko
+
+# 공통조각(includes)은 삽입용이므로 개별 페이지로 만들지 않음
+exclude_docs: |
+  includes/
+
+# ── 메뉴 구성 ──────────────────────────────────────
+# 새 교안을 추가할 때는 docs/ 아래에 md 파일을 만들고
+# 여기에 한 줄 추가하면 됩니다.
+nav:
+  - 홈: index.md
+  - 사회적협동조합:
+      - 회계·세무 기초 교육: 사회적협동조합/회계세무-기초교육.md

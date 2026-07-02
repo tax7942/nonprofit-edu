@@ -1,0 +1,13 @@
+# MkDocs 빌드 결과물 (배포는 GitHub Actions가 처리)
+site/
+
+# Python
+__pycache__/
+.venv/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# 원본 PDF는 저장소에 올리지 않음 (용량 절약)
+*.pdf
