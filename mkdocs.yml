@@ -5,6 +5,9 @@ site_url: https://tax7942.github.io/nonprofit-edu/  # GitHub 계정명이 다르
 theme:
   name: material
   language: ko
+  font:
+    text: Noto Sans KR
+    code: JetBrains Mono
   palette:
     # 라이트 모드
     - media: "(prefers-color-scheme: light)"
@@ -48,6 +51,9 @@ plugins:
 # 공통조각(includes)은 삽입용이므로 개별 페이지로 만들지 않음
 exclude_docs: |
   includes/
+
+extra_css:
+  - stylesheets/extra.css
 
 # ── 메뉴 구성 ──────────────────────────────────────
 # 새 교안을 추가할 때는 docs/ 아래에 md 파일을 만들고
